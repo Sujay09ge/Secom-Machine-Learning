@@ -1,0 +1,36 @@
+# Data files (too large / raw source — do not commit)
+data/secom.data
+data/secom_labels.data
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Artifacts / model outputs (track selectively)
+artifacts/*.pkl
+artifacts/*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code
+CLAUDE.md
