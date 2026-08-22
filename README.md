@@ -18,8 +18,6 @@ Avoid overfitting. Favor models that generalise well over models that memorise t
 - Munirathinam & Ramadoss (2016) — primary methodology guide
 - Kerdprasop & Kerdprasop (2003) — supplementary methodology
 
-**Instructor notes (in `/notes/SECOM Tilo Notes.pdf`):** Contain explicit constraints
-that override general best practice where they conflict — treat them as hard requirements.
 
 ---
 
